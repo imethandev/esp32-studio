@@ -1,0 +1,6 @@
+node_modules
+dist
+*.local
+.DS_Store
+# Your projects, saved by the dev server (see server/studio-data.ts)
+studio-data/
