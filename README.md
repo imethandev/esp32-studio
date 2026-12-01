@@ -1,4 +1,4 @@
-# Breadboard Studio
+# ESP32 Studio
 
 Plan ESP32 breadboard builds with Gemini. Pick your parts, describe what you want, and get a drawn breadboard layout, checked for wiring and power mistakes before it's saved, plus the Arduino code to run it.
 

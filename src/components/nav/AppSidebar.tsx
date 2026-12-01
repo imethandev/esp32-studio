@@ -45,8 +45,7 @@ export function AppSidebar({ onNewProject }: { onNewProject: () => void }) {
                   <CircuitBoardIcon className="size-4" />
                 </div>
                 <div className="grid flex-1 text-left leading-tight">
-                  <span className="truncate font-heading text-base font-semibold">Breadboard Studio</span>
-                  <span className="truncate text-xs text-muted-foreground">ESP32 projects</span>
+                  <span className="truncate font-heading text-base font-semibold">ESP32 Studio</span>
                 </div>
               </NavLink>
             </SidebarMenuButton>

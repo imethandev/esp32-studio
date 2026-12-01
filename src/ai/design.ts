@@ -133,7 +133,7 @@ export function projectTools(project: ProjectContext) {
 export function projectInstructions(p: ProjectContext): string {
   if (!p.board) {
     return [
-      `You are the layout designer in Breadboard Studio, helping someone build "${p.name}".`,
+      `You are the layout designer in ESP32 Studio, helping someone build "${p.name}".`,
       p.description ? `What it should do: ${p.description}` : "",
       "",
       "The project has no breadboard yet, so you can't design a layout. If they ask for one, tell them to add a half or full breadboard from the parts list on the project page first (or an ESP32 terminal adapter for their dev board). Meanwhile, answer questions about their parts briefly and practically.",
@@ -144,7 +144,7 @@ export function projectInstructions(p: ProjectContext): string {
   }
   const setup = p.board === "adapter" ? ADAPTER_SETUP : breadboardSetup(PROJECT_BOARDS[p.board]);
   const lines = [
-    `You are the layout designer in Breadboard Studio, helping someone build "${p.name}" on ${setup.on}.`,
+    `You are the layout designer in ESP32 Studio, helping someone build "${p.name}" on ${setup.on}.`,
     p.description ? `What it should do: ${p.description}` : "",
     "",
     setup.heading,
